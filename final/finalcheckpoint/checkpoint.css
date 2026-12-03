@@ -1,0 +1,220 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #413b3b;
+}
+
+header {
+    background-color: #e0dcd9;
+    padding: 10px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e0dcd9;
+    padding: 10px;
+}
+
+nav a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #887979;
+    color: white;
+}
+
+nav a.active {
+    background-color: #eb7777;
+    color: white;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: #e0dcd9;
+    overflow: auto;
+}
+
+.wrapper .mainrow {
+    gap: 20px;
+}
+
+.wrapper .column {
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.hotspot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.workday {
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.workday a {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 4px;
+    background-color: #eb7777;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.workday a:hover {
+    background-color: #887979;
+}
+
+.trainerinfo fieldset {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #a3a2a1;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+.trainerinfo legend {
+    font-weight: bold;
+}
+
+.trainerinfo .form-row {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.trainerinfo .submit {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #eb7777;
+    color: white;
+}
+
+.trainerinfo .submit:hover {
+    background-color: #887979;
+}
+
+
+.calendarspot {
+    width: 100%;
+    min-width: 640px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: #e0dcd9;
+}
+
+.calendarspot caption {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.calendarspot th {
+    background-color: #eb7777;
+    color: #ffffff;
+}
+
+.calendarspot th,
+.calendarspot td {
+    border: 1px solid #000000;
+}
+
+.shortened {
+    display: none;
+}
+
+.calendarspot td {
+    height: 90px;
+    vertical-align: top;
+}
+
+.calendarevent {
+    margin: 8px 0 0;
+    padding: 6px;
+    font-size: 0.875rem;
+}
+
+.calendarevent a {
+    display: block;
+}
+
+.intro {
+    width: 100%;
+    max-width: 70ch;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.mainrow {
+    display: flex;
+    box-sizing: border-box;
+}
+
+.column {
+    flex: 1;
+    min-width: 0;
+    min-height: 180px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: #e0dcd9;
+    padding: 10px;
+}
+
+@media ONLY screen AND (max-width: 700px) {
+    .wrapper {
+        padding: 16px;
+    }
+
+    .trainerinfo .form-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .calendarspot .day-long {
+        display: none;
+    }
+
+    .calendarspot .shortened {
+        display: inline;
+    }
+
+    .mainrow {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+}
