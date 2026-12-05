@@ -14,29 +14,44 @@
             <a href="about.html">About</a>
             <a href="events.html">Events</a>
             <a href="hotspots.html">Hotspots</a>
+            <a href="tips.html">Tips and Tricks</a>
             <a href="join.html" class="active">Join Us</a>
         </nav>
     </header>
     <main class="wrapper">
             <h2>Sign Up to Join the Club</h2>
             <p class="workday"><a href="https://my.byuh.edu/communities/club-presidencies/dashboard">Join on Workday</a></p>
-            <form class="trainerinfo" method="post">
+            <form class="trainerinfo" id="join-form" method="post">
                 <fieldset>
                     <legend>Player Information</legend>
-                    <div class="form-row">
-                        <label for="firstname">First Name:</label>
-                        <input type="text" id="firstname" name="firstname" autocomplete="given-name" required>
-                    </div>
-                    <div class="form-row">
-                        <label for="trainer-code">Trainer Code:</label>
-                        <input type="text" id="trainer-code" name="trainerCode" autocomplete="off" required>
-                    </div>
+                        <div class="form-row">
+                            <label for="firstname">First Name:</label>
+                            <input type="text" id="firstname" name="firstname" autocomplete="given-name" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="trainer-code">Trainer Code:</label>
+                            <input type="text" id="trainer-code" name="trainerCode" autocomplete="off" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="playerlevel">Player Level:</label>
+                            <input type="number" id="playerlevel" name="playerLevel" min="1" required>
+                        </div>
+                        <div class="form-row">
+                            <span id="experience-label">Experience Level:</span>
+                            <div role="group" aria-labelledby="experience-label">
+                                <label><input type="radio" id="radio1" name="experience" value="new" required> New / Returning</label>
+                                <label><input type="radio" id="radio2" name="experience" value="casual" required> Casual</label>
+                                <label><input type="radio" id="radio3" name="experience" value="hardcore" required> Hardcore</label>
+                            </div>
+                        </div>
                 </fieldset>
                 <button class="submit" type="submit">Submit</button>
             </form>
-            <p>The Presidency will send you a friend request upon submission!</p>
+            <p id="join-message" role="status" aria-live="polite"></p>
+            <p>We'll use this info to help us help you enjoy Pokemon Go! as much as possible.</p>
     </main>
     <footer>&copy; 2027 BYU-Hawaii Pokemon Go Club</footer>
+    <script src="join.js"></script>
 </body>
 </html>
     
